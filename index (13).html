@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>🎂 open your birthday treat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Oleo+Script:wght@400;700&family=Sour+Gummy:wght@400;500;600;700;800&family=Handlee&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #FFF1DF; }
+.cd-root *, .cd-root *::before, .cd-root *::after { margin: 0; padding: 0; box-sizing: border-box; }
+.cd-root {
+  --cocoa: #4A2617; --cocoa-deep: #351A10; --milk: #8A5233; --milk-light: #B5774F; --caramel: #E39A4B; --cream: #FFF4E4; --cream-deep: #FFE7CB;
+  --berry: #1F8A94; --berry-deep: #12626B; --berry-light: #BFE3E4; --mint: #BDE6D2; --gold: #F2C25B; --ink: #4A2617; --ink-soft: #8A634D;
+  font-family: 'Sour Gummy', sans-serif; color: var(--ink); background: var(--cream); line-height: 1.5; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.cd-root img { display: block; max-width: 100%; }
+.cd-sec { padding: 76px 20px; position: relative; }
+.cd-in { max-width: 520px; margin: 0 auto; position: relative; z-index: 1; }
+.cd-head { text-align: center; margin-bottom: 32px; }
+.cd-kick { display: inline-block; font-family: 'Oleo Script', cursive; font-size: 19px; line-height: 1; color: #fff; background: var(--berry); padding: 8px 22px 10px; margin-bottom: 14px; clip-path: polygon(0 0,100% 0,calc(100% - 9px) 50%,100% 100%,0 100%,9px 50%); }
+.cd-h2 { font-family: 'Bagel Fat One', cursive; font-weight: 400; font-size: clamp(35px, 9.8vw, 56px); line-height: 1.02; text-wrap: balance; }
+.cd-h2 em { font-style: normal; font-family: 'Oleo Script', cursive; font-weight: 700; color: var(--berry-deep); }
+.cd-sub { font-family: 'Handlee', cursive; font-size: 17px; color: var(--ink-soft); margin-top: 8px; }
+.cd-up { opacity: 0; transform: translateY(26px); transition: opacity .7s, transform .8s cubic-bezier(.2,.8,.2,1); } .cd-up.in { opacity: 1; transform: none; }
+
+/* ───────── 1 hero ───────── */
+.cd-hero { min-height: 100vh; min-height: 100svh; position: relative; overflow: hidden; text-align: center; display: flex; flex-direction: column; align-items: center;
+  background: radial-gradient(circle at 50% 78%, rgba(255,255,255,.65) 0, transparent 46%), repeating-conic-gradient(from 0deg at 50% 78%, #9ED4D8 0 7.5deg, #B6E2E4 7.5deg 15deg); }
+.cd-drip { position: absolute; top: 0; left: 50%; width: max(100%, 480px); transform: translateX(-50%); z-index: 2; filter: drop-shadow(0 5px 0 rgba(74,38,23,.16)); }
+.cd-drop { animation: cd-drop 4.6s ease-in infinite; transform-box: fill-box; transform-origin: 50% 0; }
+.cd-drop.b { animation-delay: -2.1s; }
+@keyframes cd-drop { 0% { transform: translateY(0) scale(.3); opacity: 0; } 12% { opacity: 1; transform: translateY(4px) scale(1,.9); } 34% { transform: translateY(16px) scale(.94,1.15); } 70% { transform: translateY(250px) scale(.85,1.2); opacity: 1; } 80%,100% { transform: translateY(330px) scale(.6); opacity: 0; } }
+.cd-copy { position: relative; z-index: 4; padding: clamp(140px, 20.5vh, 190px) 18px 0; }
+.cd-h1 { font-family: 'Bagel Fat One', cursive; font-weight: 400; font-size: clamp(42px, 13.2vw, 96px); line-height: .96; color: var(--cocoa); text-shadow: 0 3px 0 #fff, 0 -3px 0 #fff, 3px 0 0 #fff, -3px 0 0 #fff, 2px 2px 0 #fff, -2px 2px 0 #fff, 2px -2px 0 #fff, -2px -2px 0 #fff, 0 8px 0 rgba(18,98,107,.35); }
+.cd-h1 em { font-style: normal; white-space: nowrap; font-family: 'Oleo Script', cursive; font-weight: 700; color: var(--berry-deep); font-size: 1.04em; }
+.cd-hsub { font-family: 'Handlee', cursive; font-size: clamp(17px, 4.6vw, 21px); line-height: 1.35; margin-top: 24px; color: #6B3A2A; white-space: pre-line; }
+.cd-barwrap { position: relative; z-index: 3; width: 236px; margin: auto auto -4px; padding-top: 18px; animation: cd-rise 1.2s cubic-bezier(.2,1.3,.4,1) both .2s; }
+@keyframes cd-rise { from { transform: translateY(180px) rotate(6deg); } }
+.cd-tilt { transform: rotate(-5deg); animation: cd-tilt 5s ease-in-out infinite; transform-origin: 50% 100%; } @keyframes cd-tilt { 50% { transform: rotate(4deg); } }
+.cd-bar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 8px 8px 26px; background: #5E3220; border-radius: 12px 12px 0 0; width: 206px; margin: 0 auto; -webkit-mask: radial-gradient(circle at 100% 0, transparent 34px, #000 35px) , linear-gradient(#000,#000); mask: radial-gradient(circle 25px at calc(100% - 4px) 8px, transparent 98%, #000) intersect, radial-gradient(circle 20px at calc(100% - 38px) 2px, transparent 98%, #000) intersect, radial-gradient(circle 20px at calc(100% - 4px) 44px, transparent 98%, #000); -webkit-mask-composite: source-in; mask-composite: intersect; }
+.cd-bar i { height: 56px; border-radius: 6px; background: linear-gradient(145deg, #A8683F, #74432A); box-shadow: inset 3px 3px 0 #BE7E55, inset -3px -4px 0 #56301E; display: grid; place-items: center; }
+.cd-bar i::after { content: ''; width: 22px; height: 20px; background: #8A5233; box-shadow: inset 0 0 0 20px rgba(86,48,30,.55); clip-path: path('M11 0L13.800 6.800L21 7.400L15.500 12.200L17.200 19.500L11 15.600L4.800 19.500L6.500 12.200L1 7.400L8.200 6.800Z'); }
+.cd-foil { position: relative; height: 34px; margin-top: -18px; background: linear-gradient(100deg, #E9C56F, #FFF3C9 22%, #E2B24E 40%, #FFF0BE 62%, #D9A440 84%, #FBE39F); clip-path: polygon(0 40%,6% 8%,13% 44%,20% 2%,28% 42%,36% 10%,44% 46%,52% 0,60% 40%,68% 8%,76% 46%,84% 4%,92% 40%,100% 12%,100% 100%,0 100%); width: 222px; margin-left: auto; margin-right: auto; z-index: 2; }
+.cd-wrap { position: relative;  background: repeating-linear-gradient(115deg, #17757F 0 16px, #12626B 16px 32px); height: 196px; border-radius: 2px 2px 14px 14px; box-shadow: inset 10px 0 14px rgba(255,255,255,.22), inset -12px 0 16px rgba(0,40,45,.3), 0 24px 34px rgba(0,50,60,.32); padding-top: 22px; }
+.cd-label { width: 88%; margin: 0 auto; background: var(--cream); border-radius: 50%/30%; padding: 18px 10px 19px; box-shadow: 0 0 0 4px var(--gold), 0 0 0 7px var(--cocoa); line-height: 1.05; }
+.cd-label small { display: block; font-size: 13px; font-weight: 700; color: var(--milk); letter-spacing: .03em; } .cd-label b { display: block; font-family: 'Oleo Script', cursive; font-weight: 700; font-size: 32px; color: var(--berry-deep); margin: 3px 0 5px; }
+.cd-cue { font-family: 'Caveat', cursive; font-weight: 700; font-size: 23px; color: #fff; text-align: center; margin-top: 10px; animation: cd-bob 1.9s ease-in-out infinite; } @keyframes cd-bob { 50% { transform: translateY(6px); } }
+.cd-fl { position: absolute; z-index: 3; animation: cd-float 5.6s ease-in-out infinite; filter: drop-shadow(0 8px 8px rgba(0,50,60,.22)); } @keyframes cd-float { 50% { transform: translateY(-14px) rotate(10deg); } }
+
+/* ───────── 2 the first bite ───────── */
+.cd-first { background: var(--cream); padding-top: 86px; }
+.cd-pic { position: relative; width: 84%; margin: 0 auto; transform: rotate(2.4deg); padding: 14px; border-radius: 18px; background: #6E3D26; background-image: linear-gradient(145deg, #93583A, #5E3220); box-shadow: inset 4px 4px 0 #B5774F, inset -5px -6px 0 #43220F, 0 22px 34px -12px rgba(74,38,23,.55); }
+.cd-pic .im { aspect-ratio: 5/4; border-radius: 8px; overflow: hidden; box-shadow: inset 0 0 0 4px #43220F; } .cd-pic img { width: 100%; height: 100%; object-fit: cover; }
+.cd-pic img.st { height: auto; object-fit: contain; position: absolute; right: -30px; top: -30px; width: 88px; transform: rotate(14deg); }
+.cd-scrap { position: relative; margin: -34px 0 0; width: 92%; background: #F7D06F; background-image: linear-gradient(100deg, rgba(255,255,255,.5) 0, transparent 12%, rgba(160,100,10,.16) 30%, rgba(255,255,255,.35) 46%, transparent 60%, rgba(160,100,10,.16) 78%, rgba(255,255,255,.3)); padding: 24px 26px 22px; transform: rotate(-2deg); clip-path: polygon(0 8%,4% 2%,9% 7%,15% 1%,22% 6%,30% 1%,38% 6%,46% 2%,55% 7%,63% 1%,71% 6%,80% 1%,88% 7%,95% 2%,100% 8%,99% 50%,100% 93%,95% 99%,87% 94%,79% 99%,70% 94%,61% 99%,52% 95%,43% 99%,34% 94%,25% 99%,16% 94%,8% 99%,0 93%,1% 50%); }
+.cd-scrap p { font-family: 'Caveat', cursive; font-weight: 600; font-size: 23px; line-height: 1.16; color: #5A3306; } .cd-scrap small { font-family: 'Handlee', cursive; font-size: 14.5px; color: #8A5A0B; display: block; margin-top: 7px; }
+
+/* ───────── 3 nutrition facts ───────── */
+.cd-nut { background: repeating-linear-gradient(90deg, rgba(31,138,148,.14) 0 22px, transparent 22px 44px), repeating-linear-gradient(0deg, rgba(31,138,148,.14) 0 22px, transparent 22px 44px), #F3FAF9; }
+.cd-facts { position: relative; background: #fff; border: 4px solid #24120A; padding: 12px 14px 14px; max-width: 336px; margin: 0 auto; color: #24120A; transform: rotate(-1.2deg); box-shadow: 10px 12px 0 rgba(74,38,23,.16); }
+.cd-facts h3 { font-family: 'Bagel Fat One', cursive; font-weight: 400; font-size: 37px; line-height: 1; } .cd-facts .sv { font-size: 15px; line-height: 1.3; border-bottom: 9px solid #24120A; padding: 4px 0 8px; }
+.cd-cal { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 5px solid #24120A; padding: 5px 0 4px; } .cd-cal b { font-size: 24px; font-weight: 800; line-height: 1.1; } .cd-cal strong { font-family: 'Bagel Fat One', cursive; font-weight: 400; font-size: 38px; line-height: 1; color: var(--berry-deep); }
+.cd-row { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; border-bottom: 1.5px solid #24120A; padding: 6px 0 7px; font-size: 16.5px; line-height: 1.2; } .cd-row b { font-weight: 700; } .cd-row span:nth-child(2) { font-weight: 800; }
+.cd-row i { grid-column: span 2; height: 7px; background: #D6EEEF; border-radius: 9px; overflow: hidden; } .cd-row i::before { content: ''; display: block; height: 100%; width: var(--w); border-radius: 9px; background: linear-gradient(90deg, var(--milk), var(--berry)); transform: scaleX(0); transform-origin: 0 50%; transition: transform 1.2s cubic-bezier(.2,.9,.3,1); transition-delay: calc(var(--d) * .18s + .2s); } .in .cd-row i::before { transform: none; }
+.cd-fine { font-size: 14px; line-height: 1.3; margin-top: 9px; }
+.cd-stampd { position: absolute; right: -14px; bottom: -34px; width: 106px; height: 106px; border-radius: 50%; border: 4px double var(--berry-deep); color: var(--berry-deep); display: grid; place-items: center; text-align: center; font-family: 'Oleo Script', cursive; font-weight: 700; font-size: 19px; line-height: 1.02; background: rgba(243,250,249,.94); transform: rotate(-16deg) scale(2.2); opacity: 0; transition: transform .45s cubic-bezier(.5,0,.3,1.5) 1.5s, opacity .2s 1.5s; } .in .cd-stampd { transform: rotate(-16deg) scale(1); opacity: 1; }
+
+/* ───────── 4 the heart box ───────── */
+.cd-boxs { background: linear-gradient(180deg, var(--cream) 0, #D3ECEC 100%); overflow: hidden; }
+.cd-hbox { position: relative; width: min(100%, 340px); margin: 0 auto; } .cd-hbox svg { display: block; width: 100%; overflow: visible; }
+.cd-lid { transition: transform 1.5s cubic-bezier(.5,0,.2,1) .3s; transform-box: fill-box; transform-origin: 50% 60%; } .in .cd-lid { transform: translate(40%, -14%) rotate(34deg) scale(.92); opacity: 1; }
+.cd-lidw { transition: opacity .6s 1.5s; } .in .cd-lidw { opacity: 0; }
+.cd-ch { transform-box: fill-box; transform-origin: center; transform: scale(.2); opacity: 0; transition: transform .6s cubic-bezier(.3,1.8,.5,1), opacity .3s; transition-delay: calc(var(--i) * .13s + 1.3s); } .in .cd-ch { transform: none; opacity: 1; }
+.cd-menu { list-style: none; background: var(--cream); border: 3px solid var(--cocoa); border-radius: 16px; padding: 10px 18px 12px; margin-top: 22px; box-shadow: inset 0 0 0 4px var(--cream), inset 0 0 0 6px var(--gold); }
+.cd-menu li { display: grid; grid-template-columns: 42px 1fr; gap: 10px; align-items: center; padding: 7px 0; border-bottom: 2px dotted #D9B48C; } .cd-menu li:last-child { border: 0; }
+.cd-menu svg { width: 42px; height: 42px; } .cd-menu b { font-family: 'Oleo Script', cursive; font-weight: 400; font-size: 19px; line-height: 1.1; color: var(--berry-deep); display: block; } .cd-menu span { font-family: 'Handlee', cursive; font-size: 15.5px; line-height: 1.22; color: #6B4632; display: block; }
+
+/* ───────── 5 assorted us ───────── */
+.cd-tray-s { background: linear-gradient(180deg, #D3ECEC, #B6E2E4); }
+.cd-tray { background: #5E3220; background-image: radial-gradient(circle at 50% 50%, rgba(255,255,255,.06) 1px, transparent 1.5px); background-size: 7px 7px; border-radius: 26px; padding: 22px 14px 18px; box-shadow: inset 0 0 0 5px var(--gold), inset 0 0 0 8px #43220F, 0 26px 40px -14px rgba(74,38,23,.6); display: grid; grid-template-columns: 1fr 1fr; gap: 18px 8px; max-width: 420px; margin: 0 auto; }
+.cd-cup { text-align: center; } .cd-cup .pl { position: relative; width: 100%; max-width: 168px; aspect-ratio: 1; margin: 0 auto; border-radius: 50%; padding: 10%; background: repeating-conic-gradient(#F9E3B6 0 5deg, #DDB36A 5deg 10deg); box-shadow: 0 8px 14px rgba(0,0,0,.4); }
+.cd-cup:nth-of-type(even) .pl { background: repeating-conic-gradient(#BFE3E4 0 5deg, #5FB5BC 5deg 10deg); }
+.cd-cup .im { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 5px #6E3D26, 0 5px 10px 4px rgba(60,20,0,.4); } .cd-cup img { width: 100%; height: 100%; object-fit: cover; }
+.cd-cup p { font-family: 'Caveat', cursive; font-weight: 600; font-size: 19px; line-height: 1.06; color: #FFE9CF; margin-top: 10px; padding: 0 4px; }
+
+/* ───────── 6 recipe letter ───────── */
+.cd-rec { background: linear-gradient(180deg, #B6E2E4, #FFE7CB 40%, var(--cream)); padding-bottom: 88px; }
+.cd-mugwrap { position: relative; width: 170px; margin: 0 auto -34px; z-index: 3; } .cd-mugwrap svg { display: block; width: 100%; overflow: visible; }
+.cd-steam { animation: cd-steam 3s ease-in-out infinite; } .cd-steam.b { animation-delay: -1.1s; } .cd-steam.c { animation-delay: -2s; } @keyframes cd-steam { 0% { opacity: 0; transform: translateY(8px); } 45% { opacity: .9; } 100% { opacity: 0; transform: translateY(-14px); } }
+.cd-mm { animation: cd-bob 2.4s ease-in-out infinite; } .cd-mm.b { animation-delay: -1.2s; }
+.cd-card { position: relative; z-index: 2; background: #FFFDF7 repeating-linear-gradient(transparent 0 29px, rgba(125,185,220,.4) 29px 30px) 0 88px; border-radius: 10px; padding: 50px 22px 24px; box-shadow: 0 18px 36px -8px rgba(74,38,23,.35), 0 0 0 1px rgba(74,38,23,.06); transform: rotate(-.8deg); }
+.cd-card h3 { font-family: 'Oleo Script', cursive; font-weight: 700; font-size: 28px; line-height: 1.1; color: var(--berry-deep); border-bottom: 3px solid var(--berry); padding-bottom: 6px; margin-bottom: 6px; }
+.cd-card .meta { font-family: 'Handlee', cursive; font-size: 15px; color: var(--ink-soft); margin-bottom: 12px; }
+.cd-card p.l { font-family: 'Caveat', cursive; font-weight: 500; font-size: 21px; line-height: 30px; } .cd-card p.g { margin-bottom: 14px; }
+.cd-card mark { background: linear-gradient(transparent 56%, #FFD9A3 56%); color: inherit; padding: 0 3px; }
+.cd-card .sig { text-align: right; font-family: 'Oleo Script', cursive; font-size: 25px; color: var(--berry-deep); margin-top: 8px; }
+.cd-ticket { position: relative; display: flex; align-items: center; gap: 12px; margin: 30px auto 0; max-width: 400px; background: linear-gradient(110deg, #F9D97F, #FFF0BF 35%, #F2C25B 70%, #FBE6A6); color: #5A3306; padding: 16px 24px; transform: rotate(1.4deg); -webkit-mask: radial-gradient(circle at 0 50%, transparent 11px, #000 12px) 0 0/51% 100% no-repeat, radial-gradient(circle at 100% 50%, transparent 11px, #000 12px) 100% 0/51% 100% no-repeat; mask: radial-gradient(circle at 0 50%, transparent 11px, #000 12px) 0 0/51% 100% no-repeat, radial-gradient(circle at 100% 50%, transparent 11px, #000 12px) 100% 0/51% 100% no-repeat; }
+.cd-ticket img { width: 54px; flex: none; transform: rotate(-8deg); } .cd-ticket b { font-family: 'Bagel Fat One', cursive; font-weight: 400; font-size: 20px; line-height: 1.05; display: block; } .cd-ticket span { font-family: 'Handlee', cursive; font-size: 15px; line-height: 1.2; display: block; margin-top: 3px; }
+.cd-foot { text-align: center; padding: 34px 20px max(22px, env(safe-area-inset-bottom)); background: var(--cocoa); color: var(--cream); position: relative; } .cd-foot p:nth-of-type(1) { font-family: 'Oleo Script', cursive; font-size: 21px; } .cd-foot p:nth-of-type(2) { font-family: 'Handlee', cursive; font-size: 14.5px; color: #E9C6A4; }
+.cd-foot svg { position: absolute; left: 0; bottom: calc(100% - 1px); width: 100%; height: 26px; }
+/* ───────── 7 make a wish ───────── */
+.cd-wish { background: linear-gradient(180deg, var(--cream), #B6E2E4 55%, #9ED4D8); padding-bottom: 96px; overflow: hidden; }
+.cd-cakebtn { display: block; position: relative; width: min(100%, 320px); margin: 0 auto; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; color: inherit; -webkit-tap-highlight-color: transparent; }
+.cd-cakebtn svg { display: block; width: 100%; overflow: visible; filter: drop-shadow(0 18px 18px rgba(0,50,60,.28)); }
+.cd-flame { transform-box: fill-box; transform-origin: 50% 100%; animation: cd-flick 1.1s ease-in-out infinite; transition: opacity .35s, transform .35s; } .cd-flame.b { animation-delay: -.4s; } .cd-flame.c { animation-delay: -.8s; }
+@keyframes cd-flick { 0%,100% { transform: scale(1,1) rotate(-3deg); } 50% { transform: scale(.88,1.12) rotate(3deg); } }
+.cd-smoke { opacity: 0; } .out .cd-smoke { animation: cd-smoke 2.2s ease-out both; } .out .cd-smoke.b { animation-delay: .12s; } .out .cd-smoke.c { animation-delay: .24s; }
+@keyframes cd-smoke { 0% { opacity: 0; transform: translateY(0); } 25% { opacity: .85; } 100% { opacity: 0; transform: translateY(-34px); } }
+.out .cd-flame { opacity: 0; transform: scale(.2); animation: none; }
+.cd-wishcue { font-family: 'Caveat', cursive; font-weight: 700; font-size: 23px; color: var(--berry-deep); text-align: center; margin-top: 14px; animation: cd-bob 1.9s ease-in-out infinite; }
+.out .cd-wishcue { animation: none; }
+.cd-wishmsg { max-width: 400px; margin: 26px auto 0; text-align: center; background: #FFFDF7; border-radius: 12px; padding: 22px 22px 20px; box-shadow: 0 16px 30px -10px rgba(0,50,60,.35); transform: rotate(-1deg) translateY(20px) scale(.96); opacity: 0; visibility: hidden; transition: opacity .6s .5s, transform .8s cubic-bezier(.2,1.3,.4,1) .5s, visibility 0s .5s; }
+.out ~ .cd-wishmsg { opacity: 1; visibility: visible; transform: rotate(-1deg); }
+.cd-wishmsg h3 { font-family: 'Bagel Fat One', cursive; font-weight: 400; font-size: 30px; line-height: 1.05; color: var(--cocoa); } .cd-wishmsg h3 em { font-style: normal; font-family: 'Oleo Script', cursive; font-weight: 700; color: var(--berry-deep); }
+.cd-wishmsg p { font-family: 'Caveat', cursive; font-weight: 600; font-size: 23px; line-height: 1.15; color: #5A3306; margin-top: 8px; }
+.cd-conf { position: absolute; left: 50%; top: 34%; width: 0; height: 0; pointer-events: none; z-index: 5; }
+.cd-conf i { position: absolute; width: 9px; height: 14px; border-radius: 2px; animation: cd-conf 1.7s cubic-bezier(.15,.7,.3,1) forwards; }
+@keyframes cd-conf { 0% { transform: translate(0,0) rotate(0); opacity: 1; } 100% { transform: translate(var(--x), var(--y)) rotate(var(--r)); opacity: 0; } }
+@media (max-height: 700px) { .cd-drip { height: 122px; } .cd-copy { padding-top: 118px; } .cd-hsub { margin-top: 16px; font-size: 16px; } .cd-barwrap { zoom: .72; } .cd-h1 { font-size: clamp(46px, 13vw, 80px); } }
+@media (min-width: 800px) { .cd-drip { width: 100%; max-height: 190px; } .cd-copy { padding-top: 168px; } .cd-h1 { font-size: 80px; } .cd-barwrap { zoom: .8; } }
+@media (min-width: 800px) and (max-height: 720px) { .cd-root .cd-drip { max-height: 112px; } .cd-root .cd-copy { padding-top: 104px; } .cd-root .cd-h1 { font-size: 58px; } .cd-root .cd-hsub { margin-top: 18px; } .cd-root .cd-barwrap { zoom: .54; } }
+@media (prefers-reduced-motion: reduce) { .cd-root * { animation: none !important; transition-duration: .01s !important; transition-delay: 0s !important; } }
+</style>
+
+<link rel="icon" type="image/png" href="https://www.lovelydesign.in/images/lovely-icon.png">
+<meta name="description" content="A birthday page: a wrapped treat with his name, a funny label about what he is made of, a box of thank-yous, your photos and a recipe letter.">
+<meta property="og:title" content="Happy Birthday">
+<meta property="og:description" content="A birthday page: a wrapped treat with his name, a funny label about what he is made of, a box of thank-yous, your photos and a recipe letter.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lovely">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Happy Birthday">
+<meta name="twitter:description" content="A birthday page: a wrapped treat with his name, a funny label about what he is made of, a box of thank-yous, your photos and a recipe letter.">
+<meta name="theme-color" content="#E3F3F2">
+</head>
+<body>
+<div class="cd-root">
+
+<!-- 1 · hero -->
+<section class="cd-hero" data-lovely-page="happy birthday">
+  <svg class="cd-drip" viewBox="0 0 480 190" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="cdg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A1D11"></stop><stop offset="1" stop-color="#6E3D26"></stop></linearGradient></defs>
+    <path class="cd-drop" d="M162 128c10 16 11 22 0 23-11-1-10-7 0-23z" fill="#6E3D26"></path><path class="cd-drop b" d="M405 112c9 14 10 20 0 21-10-1-9-7 0-21z" fill="#6E3D26"></path>
+    <path fill="url(#cdg)" d="M0 0H480V62c-6 22-24 22-27 2-4-16-20-14-22 2 0 26 0 48-26 50-24-2-22-28-24-46-2-14-22-14-24 0-4 22-30 20-32 0-2-18-24-16-25 4 0 34 2 74-28 76-30-2-25-46-27-74-2-18-24-18-25-2-2 20-28 22-32 4-4-16-21-14-22 4 0 26 2 50-22 52-26-2-22-30-24-56-2-16-24-16-26 0-4 22-28 22-32 2-2-16-18-14-20 2 0 34-4 54-21 55-18-1-21-30-21-55z"></path>
+    <g fill="#fff" opacity=".28"><path d="M12 20c-4 24-3 54 3 72 3 6 6 2 5-3-4-20-4-44-1-66 1-8-6-9-7-3zM262 18c-3 34-2 74 3 98 2 7 7 5 6-1-4-30-5-64-2-94 1-8-6-9-7-3zM396 16c-3 20-2 46 2 62 2 6 7 4 6-1-3-18-4-40-1-58 1-8-6-9-7-3z"></path></g>
+  </svg>
+  <img class="cd-fl" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect x=%2714%27 y=%2742%27 width=%2772%27 height=%2746%27 rx=%276%27 fill=%27%231F8A94%27/%3E%3Crect x=%2710%27 y=%2730%27 width=%2780%27 height=%2718%27 rx=%275%27 fill=%27%2312626B%27/%3E%3Crect x=%2744%27 y=%2730%27 width=%2712%27 height=%2758%27 fill=%27%23F2C25B%27/%3E%3Cpath d=%27M50 30C36 10 18 20 28 29c6 5 18 1 22 1zm0 0c14-20 32-10 22-1-6 5-18 1-22 1z%27 fill=%27%23F2C25B%27/%3E%3Crect x=%2714%27 y=%2744%27 width=%2772%27 height=%275%27 fill=%27%23000%27 opacity=%27.12%27/%3E%3C/svg%3E" alt style="width:54px;left:5%;top:54%" data-lovely-id="i1"><img class="cd-fl" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Cellipse cx=%2750%27 cy=%2738%27 rx=%2727%27 ry=%2732%27 fill=%27%23E39A4B%27/%3E%3Cpath d=%27M44 69h12l4 8H40z%27 fill=%27%23C97D2F%27/%3E%3Cpath d=%27M50 77c-8 8 8 12 0 22%27 stroke=%27%234A2617%27 stroke-width=%272.5%27 fill=%27none%27 stroke-linecap=%27round%27/%3E%3Cellipse cx=%2739%27 cy=%2725%27 rx=%276%27 ry=%2710%27 fill=%27%23fff%27 opacity=%27.4%27 transform=%27rotate(20 39 25)%27/%3E%3C/svg%3E" alt style="width:50px;right:5%;top:55%;animation-delay:-2s" data-lovely-id="i2"><img class="cd-fl" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Cellipse cx=%2750%27 cy=%2790%27 rx=%2740%27 ry=%276%27 fill=%27%23000%27 opacity=%27.15%27/%3E%3Crect x=%2716%27 y=%2758%27 width=%2768%27 height=%2730%27 rx=%276%27 fill=%27%236E3D26%27/%3E%3Crect x=%2724%27 y=%2738%27 width=%2752%27 height=%2724%27 rx=%276%27 fill=%27%238A5233%27/%3E%3Cpath d=%27M16 62c0-8 6-10 10-8 4-4 10-4 12 0 4-4 10-4 12 0 4-4 10-4 12 0 4-2 10 0 10 8z%27 fill=%27%23FFF4E4%27/%3E%3Cpath d=%27M24 42c0-6 6-8 9-6 3-4 9-4 11 0 3-4 9-4 11 0 3-2 9 0 9 6z%27 fill=%27%23FFF4E4%27/%3E%3Crect x=%2747%27 y=%2718%27 width=%276%27 height=%2720%27 rx=%272%27 fill=%27%231F8A94%27/%3E%3Cpath d=%27M50 6c6 6 5 11 0 11s-6-5 0-11z%27 fill=%27%23F2C25B%27/%3E%3C/svg%3E" alt style="width:52px;right:7%;bottom:10%;animation-delay:-3.4s" data-lovely-id="i3"><img class="cd-fl" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Cpath d=%27M30 6l20 34 20-34z%27 fill=%27%2312626B%27/%3E%3Cpath d=%27M40 6l10 20 10-20z%27 fill=%27%231F8A94%27/%3E%3Ccircle cx=%2750%27 cy=%2764%27 r=%2728%27 fill=%27%23E2B24E%27/%3E%3Ccircle cx=%2750%27 cy=%2764%27 r=%2722%27 fill=%27%23F9D97F%27/%3E%3Cpath d=%27M50 46l5.5 11.5 12.5 1.8-9 8.8 2.1 12.4L50 74.600 38.900 80.500 41 68.100l-9-8.800 12.500-1.800z%27 fill=%27%23E39A4B%27/%3E%3C/svg%3E" alt style="width:50px;left:6%;bottom:13%;animation-delay:-4.4s" data-lovely-id="i4">
+  <div class="cd-copy">
+    <h1 class="cd-h1" data-lovely-id="g1">Happy<br><em data-lovely-id="t1">Birthday</em><br>Bhai</h1>
+    <p class="cd-hsub" data-lovely-id="t2">aap hamare liye sab se nek insaan hain,
+phir bhi saath mein kuch meetha bhi hai</p>
+  </div>
+  <div class="cd-barwrap">
+    <div class="cd-tilt">
+      <div class="cd-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="cd-foil" aria-hidden="true"></div>
+      <div class="cd-wrap"><div class="cd-label"><small data-lovely-id="t3">made with care for</small><b data-lovely-id="t4">Bhai</b><small data-lovely-id="t5">100% gratitude, zero sharing</small></div><p class="cd-cue" data-lovely-id="t6">unwrap me ↓</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · first bite -->
+<section class="cd-sec cd-first" data-lovely-page="the first chocolate">
+  <div class="cd-in">
+    <div class="cd-head cd-up" data-in>
+      <span class="cd-kick" data-lovely-id="t7">where the kindness began</span>
+      <h2 class="cd-h2" data-lovely-id="g2">the first time you <em data-lovely-id="t8">showed up</em></h2>
+      <p class="cd-sub" data-lovely-id="t9">one small favour. zero hesitation.</p>
+    </div>
+    <div class="cd-up" data-in>
+      <div class="cd-pic"><div class="im"><img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 200 160%27 preserveAspectRatio=%27xMidYMid slice%27%3E%3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%23BFE3E4%27/%3E%3Cstop offset=%271%27 stop-color=%27%235FB5BC%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%27200%27 height=%27160%27 fill=%27url(%23g)%27/%3E%3Cg transform=%27translate(100 84) rotate(-12)%27%3E%3Cg transform=%27translate(-62 0)%27%3E%3Crect x=%27-4%27 y=%27-34%27 width=%2762%27 height=%2768%27 rx=%276%27 fill=%27%2374432A%27/%3E%3Crect x=%270%27 y=%27-30%27 width=%2754%27 height=%2760%27 rx=%274%27 fill=%27%23A8683F%27/%3E%3Cpath d=%27M18 -30v60M36 -30v60M0 -10h54M0 10h54%27 stroke=%27%2356301E%27 stroke-width=%273%27/%3E%3C/g%3E%3Cg transform=%27translate(12 6) rotate(9)%27%3E%3Crect x=%270%27 y=%27-30%27 width=%2744%27 height=%2760%27 rx=%276%27 fill=%27%2374432A%27/%3E%3Crect x=%274%27 y=%27-26%27 width=%2736%27 height=%2752%27 rx=%274%27 fill=%27%23A8683F%27/%3E%3Cpath d=%27M22 -26v52M4 -6h36M4 14h36%27 stroke=%27%2356301E%27 stroke-width=%273%27/%3E%3C/g%3E%3C/g%3E%3Cg fill=%27%23F2C25B%27%3E%3Cpath d=%27M30 30l4 9 9 4-9 4-4 9-4-9-9-4 9-4zM164 24l3 7 7 3-7 3-3 7-3-7-7-3 7-3z%27/%3E%3C/g%3E%3Crect y=%27128%27 width=%27200%27 height=%2732%27 fill=%27%2312626B%27 opacity=%27.25%27/%3E%3C/svg%3E" alt="The first chocolate" data-lovely-id="i5"></div><img class="st" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Cg transform=%27rotate(-14 50 50)%27%3E%3Crect x=%2718%27 y=%2726%27 width=%2764%27 height=%2750%27 rx=%276%27 fill=%27%2312626B%27/%3E%3Crect x=%2722%27 y=%2736%27 width=%2756%27 height=%2736%27 rx=%274%27 fill=%27%2374432A%27/%3E%3Cg stroke=%27%2356301E%27 stroke-width=%272.500%27%3E%3Cpath d=%27M40.700 36v36M59.300 36v36M22 48h56M22 60h56%27/%3E%3C/g%3E%3Crect x=%2718%27 y=%2726%27 width=%2764%27 height=%2714%27 rx=%275%27 fill=%27%23F2C25B%27/%3E%3C/g%3E%3C/svg%3E" alt data-lovely-id="i6"></div>
+      <div class="cd-scrap"><p data-lovely-id="t10">aap ne kabhi ehsaan nahi jataya. bas madad ki, jaise koi baat hi na ho. tab samajh aaya ke hamari family khushnaseeb hai.</p><small data-lovely-id="t11">p.s. shayad aap bhool gaye hon. hum nahi bhoole</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · nutrition -->
+<section class="cd-sec cd-nut" data-lovely-page="nutrition facts">
+  <div class="cd-in">
+    <div class="cd-head cd-up" data-in>
+      <span class="cd-kick" data-lovely-id="t12">read the label</span>
+      <h2 class="cd-h2" data-lovely-id="g3">what <em data-lovely-id="t13">you’re</em> made of</h2>
+      <p class="cd-sub" data-lovely-id="t14">lab tested. by the whole family. repeatedly.</p>
+    </div>
+    <div class="cd-facts" data-in=".35">
+      <h3 data-lovely-id="t15">Bhai Facts</h3>
+      <p class="sv" data-lovely-id="g4">1 serving per lifetime<br>serving size: <b data-lovely-id="t16">a big heart</b></p>
+      <div class="cd-cal"><b data-lovely-id="t17">kindness</b><strong data-lovely-id="t18">∞</strong></div>
+      <div class="cd-row"><b data-lovely-id="t19">that big laugh</b><span data-lovely-id="t20">200%</span><i style="--w:100%;--d:0"></i></div>
+      <div class="cd-row"><b data-lovely-id="t21">always has our back</b><span data-lovely-id="t22">98%</span><i style="--w:95%;--d:1"></i></div>
+      <div class="cd-row"><b data-lovely-id="t23">“no worries, I’ll handle it”</b><span data-lovely-id="t24">100%</span><i style="--w:98%;--d:2"></i></div>
+      <div class="cd-row"><b data-lovely-id="t25">masti</b><span data-lovely-id="t26">86%</span><i style="--w:84%;--d:3"></i></div>
+      <div class="cd-row"><b data-lovely-id="t27">gussa (gone in 5 min)</b><span data-lovely-id="t28">3%</span><i style="--w:9%;--d:4"></i></div>
+      <p class="cd-fine" data-lovely-id="g5">contains: patience, generosity.<br>may cause sudden thank-yous.</p>
+      <div class="cd-stampd" data-lovely-id="g6">certified<br>best<br>bhai</div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · heart box -->
+<section class="cd-sec cd-boxs" data-lovely-page="the heart box">
+  <div class="cd-in">
+    <div class="cd-head cd-up" data-in style="margin-bottom:16px">
+      <span class="cd-kick" data-lovely-id="t29">a little thank-you</span>
+      <h2 class="cd-h2" data-lovely-id="g7">a box of little <em data-lovely-id="t30">reasons</em></h2>
+      <p class="cd-sub" data-lovely-id="t31">every flavour is something we admire about you.</p>
+    </div>
+    <div data-in=".3">
+      <div class="cd-hbox">
+        <svg viewBox="0 0 340 290" aria-hidden="true">
+          <defs>
+            <linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3BB0BA"></stop><stop offset="1" stop-color="#136C76"></stop></linearGradient>
+            <radialGradient id="cm" cx=".35" cy=".3"><stop offset="0" stop-color="#B5774F"></stop><stop offset="1" stop-color="#6E3D26"></stop></radialGradient>
+            <radialGradient id="ck" cx=".35" cy=".3"><stop offset="0" stop-color="#7A4730"></stop><stop offset="1" stop-color="#3A1D11"></stop></radialGradient>
+            <radialGradient id="cw" cx=".35" cy=".3"><stop offset="0" stop-color="#FFFDF5"></stop><stop offset="1" stop-color="#EBD3AE"></stop></radialGradient>
+            <radialGradient id="cp" cx=".35" cy=".3"><stop offset="0" stop-color="#F9D97F"></stop><stop offset="1" stop-color="#E39A4B"></stop></radialGradient>
+            <g id="cup"><path d="M0-31l5 6 6-5 3 7 8-3 1 8 8 0-2 8 8 2-5 6 6 5-7 4 4 7-8 1 1 8-8-1-2 8-7-4-4 7-6-5-6 5-4-7-7 4-2-8-8 1 1-8-8-1 4-7-7-4 6-5-5-6 8-2-2-8h8l1-8 8 3 3-7 6 5z" fill="#F4D391"></path><circle r="25" fill="#C98F45"></circle></g>
+            <g id="t1"><use href="#cup"></use><circle r="22" fill="url(#cm)"></circle><path d="M-15-5c8-6 22-6 30 0M-17 4c10-6 24-6 34 0M-13 13c8-5 18-5 26 0" stroke="#FFF1DC" stroke-width="2.6" fill="none" stroke-linecap="round"></path></g>
+            <g id="t2"><use href="#cup"></use><path d="M0-22L5.600-7.700L20.900-6.800L9 2.900L12.900 17.800L0 9.500L-12.900 17.800L-9 2.900L-20.900-6.800L-5.600-7.700Z" fill="url(#cp)" stroke="#E39A4B" stroke-width="1.500" stroke-linejoin="round"></path><path d="M-10-6c2-3 5-5 8-6" stroke="#fff" stroke-width="2.600" fill="none" stroke-linecap="round"></path></g>
+            <g id="t3"><use href="#cup"></use><rect x="-19" y="-19" width="38" height="38" rx="9" fill="url(#ck)"></rect><circle r="8" fill="#E0A561"></circle><path d="M-5-3c4-4 8-2 8 2" stroke="#A86C2C" stroke-width="2" fill="none"></path><path d="M-14-13h10" stroke="#fff" stroke-width="2.6" opacity=".45" stroke-linecap="round"></path></g>
+            <g id="t4"><use href="#cup"></use><circle r="22" fill="url(#cw)"></circle><path d="M0-19C13-14 14 3 2 6c-9 2-12-8-5-11 5-2 8 2 6 5" stroke="#D9B98A" stroke-width="3" fill="none" stroke-linecap="round"></path><g fill="#F2C25B"><circle cx="-12" cy="8" r="2.4"></circle><circle cx="10" cy="13" r="2.4"></circle><circle cx="-12" cy="-9" r="2.4"></circle></g></g>
+            <g id="t5"><use href="#cup"></use><circle r="22" fill="url(#ck)"></circle><g fill="#F2C25B"><path d="M-9-9l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM8 1l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"></path><circle cx="6" cy="-9" r="2"></circle><circle cx="-7" cy="12" r="2"></circle></g></g>
+          </defs>
+          <ellipse cx="170" cy="272" rx="112" ry="12" fill="#0B3A40" opacity=".22"></ellipse>
+          <path d="M170 280C60 232 26 170 30 70V50Q30 40 40 40H300Q310 40 310 50V70C314 170 280 232 170 280z" fill="#0E5961"></path>
+          <path d="M170 264C70 222 40 166 44 76V62Q44 54 52 54H288Q296 54 296 62V76C300 166 270 222 170 264z" fill="#43220F"></path>
+          <path d="M170 264C70 222 40 166 44 76V62Q44 54 52 54H288Q296 54 296 62V76C300 166 270 222 170 264z" fill="none" stroke="#F2C25B" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"></path>
+          <g transform="translate(88 92)"><g class="cd-ch" style="--i:0"><use href="#t1"></use></g></g><g transform="translate(252 92)"><g class="cd-ch" style="--i:1"><use href="#t2"></use></g></g><g transform="translate(170 124)"><g class="cd-ch" style="--i:2"><use href="#t3"></use></g></g><g transform="translate(106 160)"><g class="cd-ch" style="--i:3"><use href="#t4"></use></g></g><g transform="translate(234 160)"><g class="cd-ch" style="--i:4"><use href="#t5"></use></g></g><g transform="translate(170 205)"><g class="cd-ch" style="--i:5"><use href="#t2"></use></g></g>
+          <g class="cd-lidw"><g class="cd-lid"><path d="M170 284C50 236 14 172 18 66V46Q18 32 32 32H308Q322 32 322 46V66C326 172 290 236 170 284z" fill="url(#cb)"></path><path d="M34 84c0-24 8-38 26-42" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" opacity=".5"></path><path d="M150 34l40 0-16 244-8 0z" fill="#FFF1DC" opacity=".95"></path><path d="M170 140c-46-34-72-14-58 10 10 16 40 8 58-10zm0 0c46-34 72-14 58 10-10 16-40 8-58-10z" fill="#FFF1DC"></path><path d="M170 140c-20-12-40-10-46 0M170 140c20-12 40-10 46 0" stroke="#E7C79A" stroke-width="3" fill="none"></path><circle cx="170" cy="141" r="13" fill="#FFE2B8"></circle></g></g>
+        </svg>
+      </div>
+      <ul class="cd-menu">
+        <li><svg viewBox="-34 -34 68 68" aria-hidden="true"><use href="#t1"></use></svg><div><b data-lovely-id="t32">milk truffle</b><span data-lovely-id="t33">your patience. calm, steady, always there</span></div></li>
+        <li><svg viewBox="-34 -34 68 68" aria-hidden="true"><use href="#t2"></use></svg><div><b data-lovely-id="t34">caramel star</b><span data-lovely-id="t35">the way you cheer us on from the front row</span></div></li>
+        <li><svg viewBox="-34 -34 68 68" aria-hidden="true"><use href="#t3"></use></svg><div><b data-lovely-id="t36">hazelnut dark</b><span data-lovely-id="t37">your humour. dry, sharp, addictive</span></div></li>
+        <li><svg viewBox="-34 -34 68 68" aria-hidden="true"><use href="#t4"></use></svg><div><b data-lovely-id="t38">white swirl</b><span data-lovely-id="t39">your calm. the room feels lighter</span></div></li>
+        <li><svg viewBox="-34 -34 68 68" aria-hidden="true"><use href="#t5"></use></svg><div><b data-lovely-id="t40">golden night</b><span data-lovely-id="t41">every time you showed up when it mattered</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · photos -->
+<section class="cd-sec cd-tray-s" data-lovely-page="assorted us">
+  <div class="cd-in">
+    <div class="cd-head cd-up" data-in>
+      <span class="cd-kick" data-lovely-id="t42">limited edition</span>
+      <h2 class="cd-h2" data-lovely-id="g8">assorted <em data-lovely-id="t43">us</em></h2>
+      <p class="cd-sub" data-lovely-id="t44">no two moments taste the same.</p>
+    </div>
+    <span id="cd-photo-count" data-lovely-hint="count:2:4:photos" style="display:none" data-lovely-id="t45">4</span>
+    <div class="cd-tray cd-up" data-in>
+      <figure class="cd-cup"><div class="pl"><div class="im"><img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 160 160%27 preserveAspectRatio=%27xMidYMid slice%27%3E%3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%270%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%23FFE7CB%27/%3E%3Cstop offset=%271%27 stop-color=%27%23F2C25B%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%27160%27 height=%27160%27 fill=%27url(%23g)%27/%3E%3Cellipse cx=%2780%27 cy=%27128%27 rx=%2752%27 ry=%2710%27 fill=%27%23fff%27 opacity=%27.7%27/%3E%3Cpath d=%27M44 62h72v36c0 20-14 30-36 30s-36-10-36-30z%27 fill=%27%231F8A94%27/%3E%3Cpath d=%27M116 74c24-4 26 28 0 30%27 stroke=%27%231F8A94%27 stroke-width=%279%27 fill=%27none%27 stroke-linecap=%27round%27/%3E%3Cellipse cx=%2780%27 cy=%2762%27 rx=%2736%27 ry=%279%27 fill=%27%23E39A4B%27/%3E%3Cg stroke=%27%23fff%27 stroke-width=%275%27 fill=%27none%27 stroke-linecap=%27round%27 opacity=%27.9%27%3E%3Cpath d=%27M66 46c-7-8 7-12 0-22M82 44c-7-8 7-14 0-26M98 46c-7-8 7-12 0-22%27/%3E%3C/g%3E%3C/svg%3E" alt="Our photo 1" data-lovely-id="i7"></div></div><p data-lovely-id="t46">our two-hour “quick chai”</p></figure>
+      <figure class="cd-cup"><div class="pl"><div class="im"><img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 160 160%27 preserveAspectRatio=%27xMidYMid slice%27%3E%3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%270%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%23BFE3E4%27/%3E%3Cstop offset=%271%27 stop-color=%27%237CCBD1%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%27160%27 height=%27160%27 fill=%27url(%23g)%27/%3E%3Cellipse cx=%2780%27 cy=%27124%27 rx=%2754%27 ry=%279%27 fill=%27%23fff%27 opacity=%27.7%27/%3E%3Cpath d=%27M26 112V70l108-16v58z%27 fill=%27%238A5233%27/%3E%3Cpath d=%27M26 70l108-16v14L26 84z%27 fill=%27%23FFF4E4%27/%3E%3Cpath d=%27M26 92l108-16%27 stroke=%27%23FFF4E4%27 stroke-width=%276%27/%3E%3Cpath d=%27M26 112h108v6H26z%27 fill=%27%236E3D26%27/%3E%3Ccircle cx=%27104%27 cy=%2746%27 r=%2710%27 fill=%27%23E39A4B%27/%3E%3Cpath d=%27M104 38v-8%27 stroke=%27%234A2617%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E" alt="Our photo 2" data-lovely-id="i8"></div></div><p data-lovely-id="t47">“just one bite,” you said</p></figure>
+      <figure class="cd-cup"><div class="pl"><div class="im"><img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 160 160%27 preserveAspectRatio=%27xMidYMid slice%27%3E%3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%270%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%23D3ECEC%27/%3E%3Cstop offset=%271%27 stop-color=%27%239ED4D8%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%27160%27 height=%27160%27 fill=%27url(%23g)%27/%3E%3Ccircle cx=%2780%27 cy=%2784%27 r=%2750%27 fill=%27%23D9A25F%27/%3E%3Ccircle cx=%2780%27 cy=%2784%27 r=%2750%27 fill=%27none%27 stroke=%27%23B97D3B%27 stroke-width=%275%27 stroke-dasharray=%273 9%27/%3E%3Cg fill=%27%234A2617%27%3E%3Cellipse cx=%2762%27 cy=%2768%27 rx=%278%27 ry=%276%27/%3E%3Cellipse cx=%2798%27 cy=%2772%27 rx=%277%27 ry=%276%27/%3E%3Cellipse cx=%2784%27 cy=%2798%27 rx=%279%27 ry=%276%27/%3E%3Cellipse cx=%2760%27 cy=%2798%27 rx=%276%27 ry=%275%27/%3E%3Cellipse cx=%27102%27 cy=%27100%27 rx=%276%27 ry=%275%27/%3E%3C/g%3E%3C/svg%3E" alt="Our photo 3" data-lovely-id="i9"></div></div><p data-lovely-id="t48">we baked. we burnt. we ate it</p></figure>
+      <figure class="cd-cup"><div class="pl"><div class="im"><img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 160 160%27 preserveAspectRatio=%27xMidYMid slice%27%3E%3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%270%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%23FFF1DF%27/%3E%3Cstop offset=%271%27 stop-color=%27%23FFD9A3%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%27160%27 height=%27160%27 fill=%27url(%23g)%27/%3E%3Crect x=%2736%27 y=%2770%27 width=%2788%27 height=%2760%27 rx=%277%27 fill=%27%23F2C25B%27/%3E%3Crect x=%2730%27 y=%2754%27 width=%27100%27 height=%2722%27 rx=%276%27 fill=%27%23E2B24E%27/%3E%3Crect x=%2772%27 y=%2754%27 width=%2716%27 height=%2776%27 fill=%27%2312626B%27/%3E%3Cpath d=%27M80 54C60 26 36 40 48 52c8 6 24 2 32 2zm0 0c20-28 44-14 32-2-8 6-24 2-32 2z%27 fill=%27%2312626B%27/%3E%3C/svg%3E" alt="Our photo 4" data-lovely-id="i10"></div></div><p data-lovely-id="t49">the surprise you planned for us</p></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · recipe letter -->
+<section class="cd-sec cd-rec" data-lovely-page="the recipe">
+  <div class="cd-in">
+    <div class="cd-head cd-up" data-in style="margin-bottom:22px">
+      <span class="cd-kick" data-lovely-id="t50">from our kitchen</span>
+      <h2 class="cd-h2" data-lovely-id="g9">the <em data-lovely-id="t51">secret</em> recipe</h2>
+    </div>
+    <div class="cd-mugwrap" aria-hidden="true"><svg viewBox="0 0 200 180">
+      <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path class="cd-steam" d="M74 44c-10-12 10-18 0-32"></path><path class="cd-steam b" d="M100 40c-10-12 10-20 0-36"></path><path class="cd-steam c" d="M126 44c-10-12 10-18 0-32"></path></g>
+      <path d="M152 88c34-8 44 44-4 48" fill="none" stroke="#1F8A94" stroke-width="15" stroke-linecap="round"></path><path d="M40 68h120v66c0 28-20 42-60 42s-60-14-60-42z" fill="#1F8A94"></path><path d="M46 80v52c0 14 6 22 16 28" stroke="#7CCBD1" stroke-width="7" fill="none" stroke-linecap="round"></path><ellipse cx="100" cy="68" rx="60" ry="17" fill="#43A9B2"></ellipse><ellipse cx="100" cy="69" rx="52" ry="12.5" fill="#5E3220"></ellipse>
+      <g class="cd-mm"><rect x="66" y="54" width="28" height="19" rx="7" fill="#fff"></rect><path d="M66 66q14 7 28 0" stroke="#D5E8E8" stroke-width="3" fill="none"></path></g><g class="cd-mm b"><rect x="100" y="52" width="28" height="20" rx="7" fill="#E3F4F4"></rect><path d="M100 64q14 7 28 0" stroke="#B5DCDE" stroke-width="3" fill="none"></path></g>
+      <g fill="#4A2617"><ellipse cx="82" cy="112" rx="5" ry="6.5"></ellipse><ellipse cx="118" cy="112" rx="5" ry="6.5"></ellipse></g><g fill="#fff"><circle cx="83.5" cy="109.500" r="1.800"></circle><circle cx="119.500" cy="109.500" r="1.800"></circle></g><path d="M92 120q8 8 16 0" stroke="#4A2617" stroke-width="3.6" fill="none" stroke-linecap="round"></path><ellipse cx="71" cy="122" rx="8" ry="5" fill="#E39A4B" opacity=".45"></ellipse><ellipse cx="129" cy="122" rx="8" ry="5" fill="#E39A4B" opacity=".45"></ellipse>
+    </svg></div>
+    <div class="cd-card cd-up" data-in>
+      <h3 data-lovely-id="t52">how to be a great bhai</h3>
+      <p class="meta" data-lovely-id="t53">serves: everyone · time: always</p>
+      <p class="l" data-lovely-id="t54">ek bara, madadgaar dil lein.</p>
+      <p class="l g" data-lovely-id="g10"><mark data-lovely-id="t55">sabr aur zordar hansi</mark> milayein. aahista se hilayein.</p>
+      <p class="l" data-lovely-id="t56">bas. itni si recipe hai.</p>
+      <p class="l g" data-lovely-id="t57">aur aap isay aasan bana dete hain.</p>
+      <p class="l" data-lovely-id="t58">shukriya, har us waqt ke liye jab aap</p>
+      <p class="l g" data-lovely-id="t59">hamesha saath rahe, Bhai.</p>
+      <p class="l" data-lovely-id="g11">cake khatam. <mark data-lovely-id="t60">meherbani nahi.</mark></p>
+      <p class="l" data-lovely-id="t61">happy birthday, bohat acha insaan</p>
+      <p class="sig" data-lovely-id="t62">aap ke sab se bare fans</p>
+    </div>
+    <div class="cd-ticket cd-up" data-in><img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Cg transform=%27rotate(-14 50 50)%27%3E%3Crect x=%2718%27 y=%2726%27 width=%2764%27 height=%2750%27 rx=%276%27 fill=%27%2312626B%27/%3E%3Crect x=%2722%27 y=%2736%27 width=%2756%27 height=%2736%27 rx=%274%27 fill=%27%2374432A%27/%3E%3Cg stroke=%27%2356301E%27 stroke-width=%272.500%27%3E%3Cpath d=%27M40.700 36v36M59.300 36v36M22 48h56M22 60h56%27/%3E%3C/g%3E%3Crect x=%2718%27 y=%2726%27 width=%2764%27 height=%2714%27 rx=%275%27 fill=%27%23F2C25B%27/%3E%3C/g%3E%3C/svg%3E" alt data-lovely-id="i11"><div><b data-lovely-id="t63">good for 1 big treat</b><span data-lovely-id="t64">dinner’s on us, any time, no expiry date</span></div></div>
+  </div>
+</section>
+
+<!-- 7 · make a wish -->
+<section class="cd-sec cd-wish" data-lovely-page="make a wish">
+  <div class="cd-in">
+    <div class="cd-head cd-up" data-in>
+      <span class="cd-kick" data-lovely-id="t67">one last thing</span>
+      <h2 class="cd-h2" data-lovely-id="g12">make a <em data-lovely-id="t68">wish</em></h2>
+      <p class="cd-sub" data-lovely-id="t69">whatever you wish for, we’re cheering for it.</p>
+    </div>
+    <div class="cd-up" data-in>
+      <button type="button" class="cd-cakebtn" id="cd-cake" aria-pressed="false" aria-label="Blow out the candles">
+        <svg viewBox="0 0 300 270" aria-hidden="true">
+          <ellipse cx="150" cy="248" rx="132" ry="14" fill="#0B3A40" opacity=".22"></ellipse>
+          <ellipse cx="150" cy="238" rx="128" ry="16" fill="#FFF4E4"></ellipse>
+          <rect x="38" y="160" width="224" height="78" rx="14" fill="#6E3D26"></rect>
+          <rect x="38" y="160" width="224" height="78" rx="14" fill="none" stroke="#43220F" stroke-width="3"></rect>
+          <path d="M40 162H260V172Q246.2 184 232.5 172Q218.8 192 205.0 172Q191.2 184 177.5 172Q163.8 192 150.0 172Q136.2 184 122.5 172Q108.8 192 95.0 172Q81.2 184 67.5 172Q53.8 192 40.0 172z" fill="#FFF4E4"></path>
+          <g fill="#F2C25B"><circle cx="70" cy="208" r="6"></circle><circle cx="110" cy="214" r="6"></circle><circle cx="150" cy="208" r="6"></circle><circle cx="190" cy="214" r="6"></circle><circle cx="230" cy="208" r="6"></circle></g>
+          <rect x="66" y="108" width="168" height="58" rx="12" fill="#8A5233"></rect>
+          <rect x="66" y="108" width="168" height="58" rx="12" fill="none" stroke="#56301E" stroke-width="3"></rect>
+          <path d="M68 110H232V120Q218.3 132 204.7 120Q191.0 140 177.3 120Q163.7 132 150.0 120Q136.3 140 122.7 120Q109.0 132 95.3 120Q81.7 140 68.0 120z" fill="#1F8A94"></path>
+          <path d="M66 140h168" stroke="#F2C25B" stroke-width="5" stroke-dasharray="2 9" stroke-linecap="round"></path>
+          <rect x="96" y="66" width="108" height="46" rx="11" fill="#12626B"></rect>
+          <path d="M98 68H202V78Q189.0 90 176.0 78Q163.0 98 150.0 78Q137.0 90 124.0 78Q111.0 98 98.0 78z" fill="#FFF4E4"></path>
+          <path d="M126 96l4.500 9 10 1.500-7.200 7 1.700 10-9-4.800-9 4.800 1.700-10-7.200-7 10-1.500z" fill="#F2C25B" transform="translate(23 -4) scale(.8)"></path>
+          <g>
+            <rect x="119" y="34" width="9" height="34" rx="3" fill="#F2C25B"></rect><rect x="146" y="30" width="9" height="38" rx="3" fill="#1F8A94"></rect><rect x="173" y="34" width="9" height="34" rx="3" fill="#E39A4B"></rect>
+            <path d="M119 44l9 5M119 54l9 5M146 40l9 5M146 50l9 5M146 60l9 5M173 44l9 5M173 54l9 5" stroke="#fff" stroke-width="2" opacity=".55"></path>
+            <path class="cd-flame" d="M123.500 8c8 8 7 18 0 18s-8-10 0-18z" fill="#F2C25B"></path><path class="cd-flame b" d="M150.500 4c8 8 7 18 0 18s-8-10 0-18z" fill="#F2C25B"></path><path class="cd-flame c" d="M177.500 8c8 8 7 18 0 18s-8-10 0-18z" fill="#F2C25B"></path>
+            <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path class="cd-smoke" d="M123 24c-6-6 6-10 0-18"></path><path class="cd-smoke b" d="M150 20c-6-6 6-10 0-18"></path><path class="cd-smoke c" d="M177 24c-6-6 6-10 0-18"></path></g>
+          </g>
+        </svg>
+        <div class="cd-conf" id="cd-conf" aria-hidden="true"></div>
+      </button>
+      <p class="cd-wishcue" id="cd-wishcue" data-lovely-id="t70">tap the cake to blow out the candles ↑</p>
+      <div class="cd-wishmsg" aria-live="polite">
+        <h3 data-lovely-id="t71">Happy <em data-lovely-id="t72">Birthday</em>, Bhai!</h3>
+        <p data-lovely-id="t73">yeh saal aap par utna hi meherbaan ho, jitne aap hamesha sab par rahe hain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="cd-foot" data-lovely-page="the end"><svg viewBox="0 0 400 26" preserveAspectRatio="none" aria-hidden="true"><path fill="#4A2617" d="M0 26V14C14-4 30-2 42 14c10 8 18-2 30-8 18-8 30 12 44 8 16-4 20-16 40-10 18 6 26 14 42 6 18-10 34-8 46 4 12 10 22 0 36-6 20-8 30 10 46 6 18-4 24-16 42-8 14 6 20 10 32 4v16z"></path></svg><p data-lovely-id="t65">made with gratitude, for you</p><p data-lovely-id="t66">happy birthday, Bhai · enjoy your day</p></footer>
+</div>
+<script>
+(function(){
+  var all = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
+  all('[data-in]').forEach(function(e){
+    if (!('IntersectionObserver' in window)) { e.classList.add('in'); return; }
+    new IntersectionObserver(function(es, o){ es.forEach(function(x){ if (x.isIntersecting){ e.classList.add('in'); o.disconnect(); } }); }, {threshold: parseFloat(e.getAttribute('data-in')) || .15}).observe(e);
+  });
+  (function(){ var c = document.getElementById('cd-photo-count'), ph = all('.cd-cup'); function f(){ var n = Math.max(2, Math.min(4, parseInt(c.textContent, 10) || 4)); ph.forEach(function(p, i){ p.style.display = i < n ? '' : 'none'; p.style.gridColumn = (n === 3 && i === 2) ? 'span 2' : ''; }); } f(); new MutationObserver(f).observe(c, {childList:true, characterData:true, subtree:true}); })();
+  (function(){
+    var b = document.getElementById('cd-cake'), box = document.getElementById('cd-conf'), cue = document.getElementById('cd-wishcue');
+    if (!b) return;
+    var cols = ['#1F8A94','#F2C25B','#E39A4B','#12626B','#BFE3E4','#8A5233','#FFF4E4'], reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function burst(){
+      if (reduce) return;
+      for (var i = 0; i < 44; i++) {
+        var p = document.createElement('i'), a = Math.random() * Math.PI * 2, d = 90 + Math.random() * 170;
+        p.style.background = cols[i % cols.length];
+        p.style.setProperty('--x', (Math.cos(a) * d).toFixed(0) + 'px');
+        p.style.setProperty('--y', (Math.sin(a) * d * .8 + 70 + Math.random() * 80).toFixed(0) + 'px');
+        p.style.setProperty('--r', (Math.random() * 720 - 360).toFixed(0) + 'deg');
+        p.style.animationDelay = (Math.random() * .15).toFixed(2) + 's';
+        box.appendChild(p);
+      }
+      setTimeout(function(){ box.innerHTML = ''; }, 2200);
+    }
+    b.addEventListener('click', function(){
+      var out = b.classList.toggle('out');
+      b.setAttribute('aria-pressed', out);
+      b.setAttribute('aria-label', out ? 'Relight the candles' : 'Blow out the candles');
+      if (out) { burst(); cue.textContent = 'tap again to relight ↑'; } else { cue.textContent = 'tap the cake to blow out the candles ↑'; }
+    });
+  })();
+})();
+</script>
+</body>
+</html>
